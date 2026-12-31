@@ -1962,7 +1962,9 @@ class PortfolioApp {
             const detailsElements = document.querySelectorAll('.project-details, .experience-details');
 
             detailsElements.forEach(details => {
-                details.open = isDesktop;
+                // On small screens, keep only the most recent job open.
+                const isLatestJob = details === document.querySelector('.experience-details');
+                details.open = isDesktop || isLatestJob;
             });
         };
 
