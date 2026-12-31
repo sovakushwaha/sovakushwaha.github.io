@@ -18,6 +18,8 @@ const cssFiles = [
   'css/education.css',
   'css/projects.css',
   'css/footer.css',
+  'css/nav.css',
+  'css/companion.css',
   'css/animations.css',
   'css/responsive.css'
 ];
@@ -34,6 +36,8 @@ const jsFiles = [
   'js/github-projects-manager.js',
   'js/cv-manager.js',
   'js/footer-manager.js',
+  'js/nav-manager.js',
+  'js/companion-manager.js',
   'js/main.js'
 ];
 

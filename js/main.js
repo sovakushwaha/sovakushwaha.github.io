@@ -8,6 +8,8 @@ import { HeaderManager } from './header-manager.js';
 import { GitHubProjectsManager } from './github-projects-manager.js';
 import { CVManager } from './cv-manager.js';
 import { FooterManager } from './footer-manager.js';
+import { NavManager } from './nav-manager.js';
+import { CompanionManager } from './companion-manager.js';
 
 class PortfolioApp {
     constructor() {
@@ -20,6 +22,8 @@ class PortfolioApp {
         this.githubProjectsManager = new GitHubProjectsManager();
         this.cvManager = new CVManager();
         this.footerManager = new FooterManager();
+        this.navManager = new NavManager();
+        this.companionManager = new CompanionManager();
     }
 
     async init() {
@@ -47,6 +51,8 @@ class PortfolioApp {
             // Initialize scroll controls and desktop disclosure defaults
             this.initScrollToTop();
             this.handleDetailsDisplay();
+            this.companionManager.init(config);
+            this.navManager.init(config);
 
             // Hide loading screen after the main portfolio content is ready
             this.loadingManager.hideLoadingScreen();

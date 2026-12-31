@@ -918,5 +918,67 @@
     "show_social_links": true,
     "availability_label": "Open to AI, software engineering & data roles",
     "tagline": "Based in the UK. Open to applied AI, software engineering, and data roles."
+  },
+  "navigation": [
+    {
+      "target": "about",
+      "label": "About"
+    },
+    {
+      "target": "experience",
+      "label": "Experience"
+    },
+    {
+      "target": "research",
+      "label": "Research"
+    },
+    {
+      "target": "ai-projects",
+      "label": "Projects"
+    },
+    {
+      "target": "skills",
+      "label": "Skills"
+    },
+    {
+      "target": "videos",
+      "label": "YouTube"
+    },
+    {
+      "target": "dashboards",
+      "label": "Power BI"
+    },
+    {
+      "target": "education",
+      "label": "Education"
+    },
+    {
+      "target": "why-me",
+      "label": "Why me"
+    }
+  ],
+  "companion": {
+    "enabled": true,
+    "greeting": "Hi! I'm Sova's robot guide. Scroll, and I'll show you around.",
+    "greeting_small": "Hi! I'm Sova's robot guide. Tap me any time.",
+    "sections": {
+      "experience": "Sova led the build of Mallow.host, an AI agent platform.",
+      "research": "This paper was presented at CISCom 2026 in Malta.",
+      "ai-projects": "Every project here links to its code. Go on, check.",
+      "skills": "From LLMs to Power BI. I can mostly just blink.",
+      "videos": "Press play! Sova explains AI in plain English.",
+      "dashboards": "Use the arrows to see more of each dashboard.",
+      "education": "Finished first in the batch. I'm taking notes.",
+      "why-me": "Still deciding? The CV is right at the top."
+    },
+    "quips": [
+      "That tickles!",
+      "Beep boop. I mean, hello.",
+      "I run on curiosity and electricity.",
+      "Sova's email is at the top, if you'd like to talk."
+    ],
+    "wake": "I wasn't sleeping. I was processing.",
+    "dark": "Ooh, night mode. Cosy.",
+    "light": "Good morning!"
   }
 }

@@ -47,6 +47,12 @@ Add any social platform with built-in icon support:
 
 **Available Icons**: `github`, `linkedin`, `twitter`, `instagram`, `youtube`, `website`, `email`, `medium`, `discord`, `code`
 
+## 🧭 Navigation Bar & Robot Guide
+
+`navigation` lists the links in the top bar. Each `target` is a section `id` in `index.html`; hidden sections are skipped.
+
+`companion` holds everything the animated robot says: `greeting`, `greeting_small` (phones), one line per section in `sections`, `quips` for clicks, and `wake`, `dark` and `light`. Set `enabled` to `false` to remove it.
+
 ## 📝 About Section
 
 Simple and flexible:
