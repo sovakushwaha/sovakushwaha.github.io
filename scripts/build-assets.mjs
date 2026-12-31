@@ -105,8 +105,54 @@ function buildSitemap(config) {
   writeFileSync('sitemap.xml', sitemap);
 }
 
+function escapeAttribute(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/"/g, '&quot;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+}
+
+// Link previews (LinkedIn, WhatsApp and similar) do not run JavaScript,
+// so the SEO tags must be present in the static HTML.
+function buildIndexSeo(config) {
+  const seo = config.site?.seo || {};
+  const baseUrl = normalizeBaseUrl(config);
+  const title = seo.title || config.site?.title || '';
+  const description = seo.description || config.site?.description || '';
+  const tags = {
+    'name="description"': description,
+    'name="keywords"': seo.keywords,
+    'name="author"': seo.author,
+    'property="og:url"': baseUrl,
+    'property="og:title"': title,
+    'property="og:description"': description,
+    'property="og:image"': seo.og_image,
+    'property="og:image:alt"': seo.og_image_alt,
+    'property="twitter:card"': seo.twitter_card,
+    'property="twitter:url"': baseUrl,
+    'property="twitter:title"': title,
+    'property="twitter:description"': description,
+    'property="twitter:image"': seo.og_image,
+    'property="twitter:image:alt"': seo.og_image_alt
+  };
+
+  let html = readFileSync('index.html', 'utf8');
+  for (const [attribute, value] of Object.entries(tags)) {
+    const pattern = new RegExp(`(<meta ${attribute} content=")[^"]*(">)`);
+    if (!pattern.test(html)) throw new Error(`index.html is missing <meta ${attribute}>`);
+    html = html.replace(pattern, (_, open, close) => open + escapeAttribute(value || '') + close);
+  }
+  html = html
+    .replace(/<title>[^<]*<\/title>/, () => `<title>${escapeAttribute(title)}</title>`)
+    .replace(/(<link rel="canonical" href=")[^"]*(">)/, (_, open, close) => `${open}${baseUrl}/${close}`);
+
+  writeFileSync('index.html', html);
+}
+
 const config = readJson('config.json');
 buildBundles();
 buildManifest(config);
 buildRobots(config);
 buildSitemap(config);
+buildIndexSeo(config);

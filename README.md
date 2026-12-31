@@ -1,8 +1,8 @@
-# Sova Kushwaha | AI/ML, Data Science & Analytics Portfolio
+# Sova Kushwaha | AI & Full-Stack Software Engineer
 
 Personal portfolio website for [Sova Kushwaha](https://github.com/sovakushwaha), built for GitHub Pages.
 
-Sova is pursuing a Master's Degree in Information Technology with Data Analytics at the University of the West of Scotland.
+Sova is an AI and full-stack software engineer completing an MSc in Information Technology with Data Analytics at the University of the West of Scotland.
 
 **Live site:** [https://sovakushwaha.github.io](https://sovakushwaha.github.io)
 

@@ -14,21 +14,21 @@
   },
   "site": {
     "title": "Sova Kushwaha",
-    "description": "AI/ML, Data Science & Analytics Portfolio",
+    "description": "AI, Software & Data Portfolio",
     "seo": {
-      "title": "Sova Kushwaha | AI/ML, Data Science & Analytics",
-      "description": "Portfolio of applied AI/ML, data science, and analytics work: PyTorch, computer vision, Python, SQL, statistical analysis, ETL pipelines, and Power BI dashboards.",
-      "keywords": "Sova Kushwaha, artificial intelligence, machine learning, data science, data analyst, computer vision, PyTorch, deep learning, Power BI, DAX, Python, SQL, pandas, model evaluation, trustworthy AI, YouTube tutor, portfolio",
+      "title": "Sova Kushwaha | AI & Full-Stack Software Engineer",
+      "description": "Portfolio of Sova Kushwaha: LLM and multi-agent systems, full-stack development, computer vision research, and data analytics with Python, SQL and Power BI.",
+      "keywords": "Sova Kushwaha, AI engineer, full-stack software engineer, LLM, RAG, multi-agent systems, FastAPI, Next.js, machine learning, computer vision, PyTorch, data analytics, Power BI, Python, SQL, Flutter, portfolio",
       "author": "Sova Kushwaha",
-      "og_image": "https://sovakushwaha.github.io/assets/profile/sova-kushwaha.jpg",
-      "og_image_alt": "Professional portrait of Sova Kushwaha",
+      "og_image": "https://sovakushwaha.github.io/assets/social/portfolio-preview.png",
+      "og_image_alt": "Sova Kushwaha, AI and Full-Stack Software Engineer",
       "twitter_card": "summary_large_image",
       "base_url": "https://sovakushwaha.github.io"
     }
   },
   "header": {
     "greeting": "Sova Kushwaha",
-    "tagline": "Applied AI researcher in computer vision and deep learning",
+    "tagline": "AI & Full-Stack Software Engineer",
     "email": "mahatosova618@gmail.com",
     "profile_image": "assets/profile/sova-kushwaha.jpg"
   },
@@ -41,7 +41,7 @@
     },
     {
       "name": "LinkedIn",
-      "url": "https://www.linkedin.com/in/sova-kushwaha-380a15265/",
+      "url": "https://www.linkedin.com/in/sova-kushwaha/",
       "icon": "linkedin"
     },
     {
@@ -58,8 +58,8 @@
   "github_username": "sovakushwaha",
   "about": {
     "paragraphs": [
-      "I am a BIT graduate currently pursuing a Master's Degree in Information Technology with Data Analytics at the University of the West of Scotland. My work sits across AI/ML, data science, and analytics: from model-based evaluation and computer vision experiments to Python/SQL analysis, statistical testing, and dashboard storytelling. I care about results that are reproducible, honest about limitations, and useful to the people who need to act on them.",
-      "My Flutter software background gives me structured problem solving, reusable code, testing, and user-focused communication. Across my portfolio I have built PyTorch evaluation pipelines, ETL workflows, SQLite data models, exploratory analyses, KPI reports, segmentation studies, and Power BI dashboards, with clear documentation so others can follow the method as well as the headline numbers."
+      "I am an AI and full-stack software engineer completing an MSc in Information Technology with Data Analytics at the University of the West of Scotland (predicted Distinction). Most recently, I led technical development of Mallow.host, Vyom Tech's AI agent platform for computer-vision datasets, designing multi-agent workflows with LLM APIs and RAG and building features with FastAPI, Next.js, and PostgreSQL. I care about results that are reproducible, honest about limitations, and useful to the people who need to act on them.",
+      "My earlier work as a mobile application developer gives me structured problem solving, reusable code, testing, and user-focused communication. Across my portfolio I have built PyTorch evaluation pipelines, ETL workflows, SQLite data models, exploratory analyses, KPI reports, segmentation studies, and Power BI dashboards, with clear documentation so others can follow the method as well as the headline numbers."
     ]
   },
   "research": {
@@ -71,7 +71,7 @@
         "filename": "publication.md",
         "year": "2026",
         "venue": "CISCom 2026",
-        "status_label": "Accepted for oral presentation",
+        "status_label": "Presented orally",
         "title": "An Explainable VGG6 Convolutional Neural Network for Multi-Class Ovarian Cyst Classification in Ultrasound Imaging",
         "citation": "2nd International Conference on Computational Intelligence and Soft Computing (CISCom 2026), Malta. Forthcoming in Springer Communications in Computer and Information Science (CCIS), Scopus-indexed.",
         "summary": "An explainable VGG6 CNN for multi-class ovarian cyst classification from ultrasound images, pairing deep-learning performance with interpretability to support clinical decision-making.",
@@ -100,9 +100,9 @@
           }
         ],
         "highlights": [
-          "Designed and evaluated an explainable VGG6 architecture for multi-class ultrasound classification.",
+          "Co-authored research on an explainable VGG6 architecture for multi-class ultrasound classification.",
           "Emphasised interpretability alongside accuracy for safer clinical use of AI models.",
-          "Accepted for international oral presentation and Springer CCIS publication."
+          "Presented orally at CISCom 2026 in Malta, with Springer CCIS publication pending."
         ],
         "topics": [
           "Computer Vision",
@@ -116,15 +116,15 @@
   },
   "why_hire": {
     "title": "Why You Should Hire Me",
-    "intro": "Five evidence-based reasons I can add value in AI/ML, data science, and analytics roles.",
+    "intro": "Five evidence-based reasons I can add value in AI, software engineering, and data roles.",
     "items": [
       {
-        "question": "Why should you hire me for AI/ML, data science, or analytics roles?",
-        "answer": "I combine model-aware thinking with software-engineering discipline and practical analytics. My portfolio spans PyTorch computer-vision evaluation, statistical analysis in Python and SQL, ETL and data-quality checks, KPI design, and dashboards that turn evidence into clear decisions. I am UK-based and ready to contribute where teams need reliable analysis and thoughtful machine learning practice."
+        "question": "Why should you hire me for AI, software, or data roles?",
+        "answer": "I combine software engineering with applied AI and practical analytics. At Vyom Tech, I led technical development of Mallow.host, working on multi-agent LLM workflows, full-stack features, and AWS deployment. My portfolio adds PyTorch computer-vision evaluation, statistical analysis in Python and SQL, ETL and data-quality checks, and dashboards that turn evidence into clear decisions. I am UK-based and ready to contribute."
       },
       {
         "question": "What makes me different from a typical fresh graduate?",
-        "answer": "Alongside my BIT degree and current Master's study in Information Technology with Data Analytics, I bring professional experience as a Flutter Developer at Gaaubesi Logistics and Thulo. That background taught me to work from requirements, debug systematically, write reusable code, test my work, use version control, and think about the person using the final product, not only the technology behind it."
+        "answer": "Alongside my BIT degree and current Master's study in Information Technology with Data Analytics, I bring professional experience as Lead AI Agent Engineer & Full-Stack Developer at Vyom Tech and as a Mobile Application Developer at Thulo and Gaaubesi Logistics. That background taught me to work from requirements, debug systematically, write reusable code, test my work, use version control, and think about the person using the final product, not only the technology behind it."
       },
       {
         "question": "How do I turn data and models into real value?",
@@ -136,12 +136,12 @@
       },
       {
         "question": "How quickly can I learn and contribute?",
-        "answer": "My move from mobile development into data science and machine learning shows I can transfer skills and build new capability deliberately. I have progressed from programming and databases in my BIT to applied AI/ML and analytics projects and current postgraduate study, while documenting what I learn. I contribute reliably by breaking unfamiliar problems into manageable steps, validating outputs, seeking context early, and improving through feedback."
+        "answer": "My move from mobile development into AI engineering and data science shows I can transfer skills and build new capability deliberately. I have progressed from programming and databases in my BIT to applied AI/ML and analytics projects and current postgraduate study, while documenting what I learn. I contribute reliably by breaking unfamiliar problems into manageable steps, validating outputs, seeking context early, and improving through feedback."
       }
     ]
   },
   "passion": {
-    "eyebrow": "YouTube Tutor \u00b7 SovaVerse",
+    "eyebrow": "YouTube Tutor · SovaVerse",
     "title": "Making Data Science, AI & ML easier to understand",
     "lead": "I believe technical knowledge becomes more valuable when it is shared clearly.",
     "body": "Through SovaVerse, I explore Data Science, Artificial Intelligence, and Machine Learning in an approachable way, documenting my learning journey while helping others build confidence with complex ideas. I am especially passionate about practical and responsible AI: preparing reliable data, understanding how models work, and communicating what results do and do not mean.",
@@ -353,7 +353,7 @@
         "date": "2026",
         "description": [
           "Built a PyTorch evaluation pipeline for CUHK Avenue public-space video anomaly detection focused on false alerts and practical reliability, not only AUC.",
-          "Reported frame AUC 0.75 / AP 0.47 with event-level false alerts/hour (~20\u00d7 lower than frame-level at best F1), threshold sensitivity, FP-burst analysis, and estimated reviewer minutes/hour.",
+          "Reported frame AUC 0.75 / AP 0.47 with event-level false alerts/hour (~20× lower than frame-level at best F1), threshold sensitivity, FP-burst analysis, and estimated reviewer minutes/hour.",
           "Tech: Python, PyTorch, OpenCV, scikit-learn, matplotlib, SciPy"
         ],
         "images": [
@@ -506,7 +506,7 @@
         "date": "2026",
         "description": [
           "Analyzed retention signals across 2,200 synthetic subscribers and quantified $21.9K in monthly recurring revenue at risk.",
-          "Compared churn across contract, tenure, usage, and support-ticket segments using point-biserial correlation and bias-corrected Cram\u00e9r's V.",
+          "Compared churn across contract, tenure, usage, and support-ticket segments using point-biserial correlation and bias-corrected Cramér's V.",
           "Monthly contracts showed 28.8% churn versus 1.9% for two-year contracts, creating a clear retention hypothesis."
         ],
         "images": [
@@ -766,22 +766,33 @@
     "title": "Professional Experience",
     "jobs": [
       {
-        "company": "Thulo",
-        "role": "Flutter Developer",
-        "date": "Mar 2025 \u2013 Oct 2025 \u00b7 8 mos",
+        "company": "Vyom Tech Ltd (Mallow.host)",
+        "role": "Lead AI Agent Engineer & Full-Stack Developer",
+        "date": "Feb 2026 – Dec 2026",
         "responsibilities": [
-          "Developed cross-platform mobile experiences with Flutter in a product-focused technology environment.",
-          "Applied structured debugging, reusable component design, and user-centered problem solving.",
-          "Extended this software-engineering foundation into reproducible data science, machine learning, and analytics work."
+          "Led technical development of an AI-enabled computer-vision dataset platform, working closely with the CEO.",
+          "Designed multi-agent AI workflows using LLM APIs, RAG, specialised tools, and delegated sub-agents.",
+          "Built full-stack features with FastAPI, Next.js, PostgreSQL, and Stripe, and helped deploy the live platform on AWS."
+        ]
+      },
+      {
+        "company": "Thulo",
+        "role": "Mobile Application Developer",
+        "date": "Mar 2025 – Aug 2025",
+        "responsibilities": [
+          "Developed, tested, and maintained application features to meet software requirements.",
+          "Investigated defects and verified fixes to improve application reliability.",
+          "Documented technical issues and supported software updates and delivery."
         ]
       },
       {
         "company": "Gaaubesi Logistics",
-        "role": "Flutter Developer",
-        "date": "Mar 2024 \u2013 Mar 2025 \u00b7 1 yr 1 mo",
+        "role": "Mobile Application Developer",
+        "date": "Mar 2024 – Mar 2025",
         "responsibilities": [
-          "Contributed to mobile application development in a logistics-focused business environment.",
-          "Worked with product requirements and application data flows to support usable digital experiences."
+          "Developed and maintained cross-platform mobile applications using Flutter and Dart.",
+          "Integrated external REST APIs and investigated communication issues with backend services.",
+          "Tested features, fixed defects, and supported application updates with the team."
         ]
       }
     ]
@@ -791,31 +802,33 @@
     "items": [
       {
         "institution": "University of the West of Scotland",
-        "qualification": "Master's Degree, Information Technology with Data Analytics",
-        "date": "Jan 2026 \u2013 Present",
+        "qualification": "MSc Information Technology with Data Analytics",
+        "date": "Jan 2026 – Expected Jan 2027",
         "status": "Currently studying",
         "details": [
-          "Postgraduate study spanning information technology, data analytics, and applied computing practice.",
-          "Building depth across data science methods, evidence-based decision-making, and practical AI/ML evaluation."
+          "Predicted Distinction, London Campus.",
+          "Dissertation: An Explainable Machine Learning Framework for Detecting Abnormal Stock-market Price and Trading-Volume Behaviour Before UK Takeover Announcements."
         ]
       },
       {
-        "institution": "KIST",
-        "qualification": "Bachelor in Information Technology (BIT)",
-        "date": "2021 \u2013 2024",
+        "institution": "KIST College & SS, Purbanchal University",
+        "qualification": "Bachelor of Information Technology (BIT)",
+        "date": "2020 – 2025",
         "details": [
-          "Built a broad foundation in programming, databases, software development, and information systems.",
-          "Developed the technical base now applied to Python, machine learning workflows, SQL, and business intelligence."
+          "CGPA 3.72/4.00, first position in the batch, and five academic gold medals.",
+          "Full academic scholarship.",
+          "Second position, KIST Fair 2080 Intra-College IT Project Competition."
         ]
       }
     ]
   },
   "skills": {
-    "title": "AI/ML, Data Science & Analytics Skills",
+    "title": "AI, Software & Data Skills",
     "categories": [
       {
         "name": "Machine Learning & AI",
         "items": [
+          "LLMs, RAG, and Multi-Agent Workflows",
           "PyTorch and TensorFlow basics",
           "Computer Vision",
           "Natural Language Processing (NLP)",
@@ -851,20 +864,22 @@
         ]
       },
       {
-        "name": "Software Background",
+        "name": "Software Engineering",
         "items": [
+          "Python, TypeScript, and JavaScript",
+          "FastAPI and Django",
+          "React and Next.js",
           "Flutter and Dart",
-          "Cross-Platform Development",
-          "Reusable Components",
-          "Testing and Debugging",
-          "User-Focused Product Thinking"
+          "PostgreSQL and REST APIs",
+          "AWS and Supabase",
+          "Testing and Debugging"
         ]
       }
     ]
   },
   "cv": {
     "title": "View or Download My CV",
-    "description": "AI/ML \u00b7 Computer Vision \u00b7 Data Science | United Kingdom",
+    "description": "AI & Full-Stack Engineering · Applied AI · Data Analytics | United Kingdom",
     "file": "assets/cv/Sova_Kushwaha_CV.pdf",
     "download_label": "Download CV",
     "open_label": "Preview CV"
@@ -880,7 +895,7 @@
   },
   "footer": {
     "show_social_links": true,
-    "availability_label": "Open to AI/ML, Data Science & Analytics roles",
-    "tagline": "Based in the UK. Open to AI/ML, computer vision, and data science roles."
+    "availability_label": "Open to AI, software engineering & data roles",
+    "tagline": "Based in the UK. Open to applied AI, software engineering, and data roles."
   }
 }
