@@ -46,7 +46,7 @@
     },
     {
       "name": "YouTube",
-      "url": "https://www.youtube.com/@sovaVerse01",
+      "url": "https://www.youtube.com/@TheSovaVerse",
       "icon": "youtube"
     },
     {
@@ -151,9 +151,30 @@
       "Machine Learning",
       "Learning in Public"
     ],
+    "videos": {
+      "title": "Recent AI videos",
+      "items": [
+        {
+          "id": "n3Ub-OdlS5I",
+          "title": "OpenAI's AI Agents Built Their Own Virtual Wedding"
+        },
+        {
+          "id": "EPz6QIoXlKc",
+          "title": "Introducing Skydive in ChatGPT: Control Your Computer With Your Voice"
+        },
+        {
+          "id": "t6WZjKmNwY0",
+          "title": "GPT-6.3 Astra: What Happens When AI Gets 24 Hours?"
+        },
+        {
+          "id": "rPOVSp6GCCI",
+          "title": "What is LLM?"
+        }
+      ]
+    },
     "cta": {
       "label": "Visit SovaVerse on YouTube",
-      "url": "https://www.youtube.com/@sovaVerse01"
+      "url": "https://www.youtube.com/@TheSovaVerse"
     },
     "instagram_cta": {
       "label": "Follow SovaVerse on Instagram",

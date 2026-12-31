@@ -1195,6 +1195,79 @@ h1 {
     border-color: rgba(96, 165, 250, 0.2);
 }
 
+.passion-videos {
+    margin-bottom: 1.75rem;
+}
+
+.passion-videos-title {
+    margin-bottom: 0.9rem;
+    color: var(--text-color);
+    font-size: 1.1rem;
+}
+
+.passion-videos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 1rem;
+}
+
+.passion-video-play,
+.passion-video iframe {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    padding: 0;
+    overflow: hidden;
+    background: #0f172a;
+    border: 0;
+    border-radius: var(--border-radius-xl);
+}
+
+.passion-video-play {
+    cursor: pointer;
+}
+
+.passion-video-play img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.25s ease;
+}
+
+.passion-video-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    display: grid;
+    place-items: center;
+    width: 3.25rem;
+    height: 3.25rem;
+    color: #ffffff;
+    background: #dc2626;
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.4);
+    transform: translate(-50%, -50%);
+}
+
+.passion-video-icon svg {
+    width: 1.6rem;
+    height: 1.6rem;
+}
+
+.passion-video-play:hover img {
+    transform: scale(1.03);
+}
+
+.passion-video-title {
+    margin: 0.55rem 0 0;
+    color: var(--text-color);
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
 .passion-actions {
     display: flex;
     flex-wrap: wrap;
@@ -1276,14 +1349,22 @@ h1 {
     }
 }
 
+@media (max-width: 560px) {
+    .passion-videos-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     .passion-cta,
-    .passion-instagram {
+    .passion-instagram,
+    .passion-video-play img {
         transition: none;
     }
 
     .passion-cta:hover,
-    .passion-instagram:hover {
+    .passion-instagram:hover,
+    .passion-video-play:hover img {
         transform: none;
     }
 }

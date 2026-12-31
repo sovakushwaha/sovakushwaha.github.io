@@ -905,6 +905,59 @@ class SectionManager {
         list.appendChild(fragment);
     }
 
+    // Shows thumbnails first and loads the YouTube player only when a video is clicked.
+    updatePassionVideos(container, videos) {
+        if (!container) return;
+
+        const items = (videos?.items || []).filter(video => /^[A-Za-z0-9_-]{11}$/.test(video?.id || ''));
+        container.replaceChildren();
+        container.hidden = items.length === 0;
+        if (!items.length) return;
+
+        const heading = document.createElement('h3');
+        heading.className = 'passion-videos-title';
+        heading.textContent = videos.title || 'Recent videos';
+
+        const grid = document.createElement('div');
+        grid.className = 'passion-videos-grid';
+
+        items.forEach(video => {
+            const title = video.title || 'YouTube video';
+            const card = document.createElement('div');
+            card.className = 'passion-video';
+
+            const button = document.createElement('button');
+            button.type = 'button';
+            button.className = 'passion-video-play';
+            button.setAttribute('aria-label', `Play video: ${title}`);
+            button.innerHTML = `
+                <img src="https://i.ytimg.com/vi/${video.id}/maxresdefault.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="passion-video-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5z"></path></svg>
+                </span>
+            `;
+            button.addEventListener('click', () => {
+                const player = document.createElement('iframe');
+                player.src = `https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&rel=0`;
+                player.title = title;
+                player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+                player.referrerPolicy = 'strict-origin-when-cross-origin';
+                player.allowFullscreen = true;
+                button.replaceWith(player);
+                player.focus();
+            });
+
+            const caption = document.createElement('p');
+            caption.className = 'passion-video-title';
+            caption.textContent = title;
+
+            card.append(button, caption);
+            grid.appendChild(card);
+        });
+
+        container.append(heading, grid);
+    }
+
     updatePassionSection(config) {
         const section = document.querySelector('.passion');
         const passion = config.passion;
@@ -929,6 +982,8 @@ class SectionManager {
                 topics.appendChild(tag);
             });
         }
+
+        this.updatePassionVideos(section.querySelector('.passion-videos'), passion.videos);
 
         const cta = section.querySelector('.passion-cta');
         const ctaUrl = this.safeUrl(passion.cta?.url);

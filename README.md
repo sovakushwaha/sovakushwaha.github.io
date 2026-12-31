@@ -6,7 +6,7 @@ Sova is an AI and full-stack software engineer completing an MSc in Information 
 
 **Live site:** [https://sovakushwaha.github.io](https://sovakushwaha.github.io)
 
-**YouTube:** [SovaVerse | Data Science, AI & ML](https://www.youtube.com/@sovaVerse01)
+**YouTube:** [SovaVerse | Data Science, AI & ML](https://www.youtube.com/@TheSovaVerse)
 
 **Instagram:** [@sovaverse](https://www.instagram.com/sovaverse/)
 
