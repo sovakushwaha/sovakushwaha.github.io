@@ -713,6 +713,8 @@ class SectionManager {
         this.toggleSection('cv', features.cv);
         this.toggleSection('projects-on-github', features.github_projects);
 
+        this.renderVideos(document.querySelector('.latest-videos'), config.latest_videos, 'h2');
+
         if (features.about) {
             this.updateAboutSection(config);
         }
@@ -906,7 +908,7 @@ class SectionManager {
     }
 
     // Shows thumbnails first and loads the YouTube player only when a video is clicked.
-    updatePassionVideos(container, videos) {
+    renderVideos(container, videos, headingTag = 'h3') {
         if (!container) return;
 
         const items = (videos?.items || []).filter(video => /^[A-Za-z0-9_-]{11}$/.test(video?.id || ''));
@@ -914,7 +916,7 @@ class SectionManager {
         container.hidden = items.length === 0;
         if (!items.length) return;
 
-        const heading = document.createElement('h3');
+        const heading = document.createElement(headingTag);
         heading.className = 'passion-videos-title';
         heading.textContent = videos.title || 'Recent videos';
 
@@ -983,7 +985,7 @@ class SectionManager {
             });
         }
 
-        this.updatePassionVideos(section.querySelector('.passion-videos'), passion.videos);
+        this.renderVideos(section.querySelector('.passion-videos'), passion.videos);
 
         const cta = section.querySelector('.passion-cta');
         const ctaUrl = this.safeUrl(passion.cta?.url);

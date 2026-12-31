@@ -56,6 +56,23 @@
     }
   ],
   "github_username": "sovakushwaha",
+  "latest_videos": {
+    "title": "Latest videos",
+    "items": [
+      {
+        "id": "n3Ub-OdlS5I",
+        "title": "OpenAI's AI Agents Built Their Own Virtual Wedding"
+      },
+      {
+        "id": "-myT80IpaMM",
+        "title": "Why Phones and Laptops Could Cost More in 2027"
+      },
+      {
+        "id": "EPz6QIoXlKc",
+        "title": "Introducing Skydive in ChatGPT: Control Your Computer With Your Voice"
+      }
+    ]
+  },
   "about": {
     "paragraphs": [
       "I am an AI and full-stack software engineer completing an MSc in Information Technology with Data Analytics at the University of the West of Scotland (predicted Distinction). Most recently, I led technical development of Mallow.host, Vyom Tech's AI agent platform for computer-vision datasets, designing multi-agent workflows with LLM APIs and RAG and building features with FastAPI, Next.js, and PostgreSQL. I care about results that are reproducible, honest about limitations, and useful to the people who need to act on them.",
@@ -152,16 +169,8 @@
       "Learning in Public"
     ],
     "videos": {
-      "title": "Recent AI videos",
+      "title": "More AI videos",
       "items": [
-        {
-          "id": "n3Ub-OdlS5I",
-          "title": "OpenAI's AI Agents Built Their Own Virtual Wedding"
-        },
-        {
-          "id": "EPz6QIoXlKc",
-          "title": "Introducing Skydive in ChatGPT: Control Your Computer With Your Voice"
-        },
         {
           "id": "t6WZjKmNwY0",
           "title": "GPT-6.3 Astra: What Happens When AI Gets 24 Hours?"
